@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Awesome Absence &amp; Leave Management</title>
+  <desc id="banner-desc">Animated banner showcasing open-source PTO trackers, HRIS time-off modules, ChatOps bots, and SaaS leave management platforms.</desc>
+
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111C33" />
+    </linearGradient>
+
+    <!-- Foreground card gradient -->
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B1221" stop-opacity="0.94" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.96" />
+    </linearGradient>
+
+    <!-- Accent gradient -->
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+
+    <!-- Soft ambient orbs -->
+    <radialGradient id="orb-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb-sky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb-indigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Architectural grid -->
+    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.55" />
+    </pattern>
+
+    <!-- Clip rounded banner -->
+    <clipPath id="banner-clip">
+      <rect width="1200" height="320" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- LAYER 1: Background & Ambient Glows -->
+    <rect width="1200" height="320" fill="url(#bg-grad)" />
+    <rect width="1200" height="320" fill="url(#grid-pattern)" />
+
+    <circle cx="190" cy="110" r="190" fill="url(#orb-emerald)">
+      <animate attributeName="r" values="175;205;175" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1010" cy="120" r="200" fill="url(#orb-sky)">
+      <animate attributeName="r" values="185;215;185" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="600" cy="295" r="210" fill="url(#orb-indigo)">
+      <animate attributeName="r" values="195;225;195" dur="10s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- LAYER 2: Animated Background Motifs (Left Workflow + Right Calendar Wallchart + Bottom Pills) -->
+    <!-- Left Motif: Leave Request -> Manager Approval -> Calendar Sync Flow -->
+    <g transform="translate(30, 56)" opacity="0.92">
+      <rect x="0" y="0" width="212" height="176" rx="12" fill="#0F172A" fill-opacity="0.78" stroke="#1E293B" stroke-width="1.2" />
+      <text x="16" y="26" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#94A3B8">LEAVE WORKFLOW</text>
+
+      <!-- Step 1 -->
+      <rect x="16" y="42" width="180" height="32" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <circle cx="32" cy="58" r="5" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3s" begin="0s" repeatCount="indefinite" />
+      </circle>
+      <text x="46" y="62" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">PTO Requested (3d)</text>
+
+      <!-- Connector 1 -->
+      <line x1="32" y1="74" x2="32" y2="90" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3 3">
+        <animate attributeName="stroke-dashoffset" values="6;0" dur="1.4s" repeatCount="indefinite" />
+      </line>
+
+      <!-- Step 2 -->
+      <rect x="16" y="90" width="180" height="32" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <circle cx="32" cy="106" r="5" fill="#10B981">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3s" begin="1s" repeatCount="indefinite" />
+      </circle>
+      <text x="46" y="110" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Manager Approved</text>
+
+      <!-- Connector 2 -->
+      <line x1="32" y1="122" x2="32" y2="138" stroke="#10B981" stroke-width="1.5" stroke-dasharray="3 3">
+        <animate attributeName="stroke-dashoffset" values="6;0" dur="1.4s" repeatCount="indefinite" />
+      </line>
+
+      <!-- Step 3 -->
+      <rect x="16" y="138" width="180" height="26" rx="7" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-opacity="0.55" stroke-width="1" />
+      <circle cx="32" cy="151" r="4.5" fill="#34D399">
+        <animate attributeName="r" values="4;5.5;4" dur="2.5s" begin="1.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="46" y="155" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#A7F3D0">iCal &amp; Slack Synced</text>
+    </g>
+
+    <!-- Right Motif: Team Absence Wallchart -->
+    <g transform="translate(958, 56)" opacity="0.92">
+      <rect x="0" y="0" width="212" height="176" rx="12" fill="#0F172A" fill-opacity="0.78" stroke="#1E293B" stroke-width="1.2" />
+      <text x="16" y="26" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#94A3B8">TEAM WALLCHART</text>
+
+      <!-- Day columns -->
+      <text x="58" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748B">M   T   W   T   F</text>
+      <line x1="56" y1="52" x2="56" y2="162" stroke="#1E293B" stroke-width="1" />
+      <line x1="88" y1="52" x2="88" y2="162" stroke="#1E293B" stroke-width="1" />
+      <line x1="120" y1="52" x2="120" y2="162" stroke="#1E293B" stroke-width="1" />
+      <line x1="152" y1="52" x2="152" y2="162" stroke="#1E293B" stroke-width="1" />
+      <line x1="184" y1="52" x2="184" y2="162" stroke="#1E293B" stroke-width="1" />
+
+      <!-- Row 1: Vacation -->
+      <text x="16" y="69" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#CBD5E1">PTO</text>
+      <rect x="60" y="58" width="90" height="16" rx="5" fill="#10B981" fill-opacity="0.82">
+        <animate attributeName="width" values="84;96;84" dur="5s" repeatCount="indefinite" />
+      </rect>
+
+      <!-- Row 2: Sick Leave -->
+      <text x="16" y="96" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#CBD5E1">Sick</text>
+      <rect x="92" y="85" width="52" height="16" rx="5" fill="#F59E0B" fill-opacity="0.82">
+        <animate attributeName="opacity" values="0.65;0.95;0.65" dur="4s" repeatCount="indefinite" />
+      </rect>
+
+      <!-- Row 3: Remote -->
+      <text x="16" y="123" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#CBD5E1">WFH</text>
+      <rect x="122" y="112" width="72" height="16" rx="5" fill="#38BDF8" fill-opacity="0.82">
+        <animate attributeName="x" values="118;126;118" dur="6s" repeatCount="indefinite" />
+      </rect>
+
+      <!-- Row 4: TOIL -->
+      <text x="16" y="150" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#CBD5E1">TOIL</text>
+      <rect x="64" y="139" width="60" height="16" rx="5" fill="#818CF8" fill-opacity="0.82">
+        <animate attributeName="width" values="54;68;54" dur="5.5s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- Bottom Floating Category Pills (safely below foreground card at y=264) -->
+    <g transform="translate(0, 264)" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="600">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4s" begin="0s" repeatCount="indefinite" />
+        <rect x="172" y="0" width="136" height="28" rx="14" fill="#0F172A" stroke="#10B981" stroke-opacity="0.55" stroke-width="1" />
+        <text x="240" y="18" text-anchor="middle" fill="#6EE7B7">Open-Source PTO</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4s" begin="0.8s" repeatCount="indefinite" />
+        <rect x="328" y="0" width="152" height="28" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1" />
+        <text x="404" y="18" text-anchor="middle" fill="#7DD3FC">HRIS &amp; ERP Suites</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4s" begin="1.6s" repeatCount="indefinite" />
+        <rect x="500" y="0" width="180" height="28" rx="14" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1" />
+        <text x="590" y="18" text-anchor="middle" fill="#C7D2FE">Attendance &amp; Shifts</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4s" begin="2.4s" repeatCount="indefinite" />
+        <rect x="700" y="0" width="156" height="28" rx="14" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="778" y="18" text-anchor="middle" fill="#FCD34D">Slack / Teams Bots</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4s" begin="3.2s" repeatCount="indefinite" />
+        <rect x="876" y="0" width="152" height="28" rx="14" fill="#0F172A" stroke="#34D399" stroke-opacity="0.55" stroke-width="1" />
+        <text x="952" y="18" text-anchor="middle" fill="#A7F3D0">SaaS Comparisons</text>
+      </g>
+    </g>
+
+    <!-- LAYER 3: Foreground Title & Subtitle Card (always on top, guaranteed unobstructed) -->
+    <g id="foreground-hero">
+      <rect x="268" y="42" width="664" height="198" rx="16" fill="url(#card-grad)" stroke="url(#accent-grad)" stroke-opacity="0.65" stroke-width="1.5" />
+
+      <!-- Top label pill -->
+      <rect x="486" y="62" width="228" height="24" rx="12" fill="#064E3B" fill-opacity="0.65" stroke="#10B981" stroke-opacity="0.65" stroke-width="1" />
+      <text x="600" y="78" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6" fill="#34D399">CURATED AWESOME LIST</text>
+
+      <!-- Main Title -->
+      <text x="600" y="128" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="33" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">
+        Awesome Absence &amp; Leave Management
+      </text>
+
+      <!-- Subtitle -->
+      <text x="600" y="164" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="500" fill="#CBD5E1">
+        Open-Source PTO Trackers • HRIS Time-Off Modules • ChatOps &amp; SaaS
+      </text>
+
+      <!-- Subtle foreground accent divider -->
+      <rect x="440" y="192" width="320" height="3" rx="1.5" fill="url(#accent-grad)" opacity="0.85">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite" />
+      </rect>
+      <text x="600" y="218" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
+        github.com/ishandutta2007/Awesome-Absence-Leave-Management
+      </text>
+    </g>
+
+    <!-- Outer crisp border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
+  </g>
+</svg>

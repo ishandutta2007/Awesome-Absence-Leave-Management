@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Absence & Leave Management — Open-Source PTO Trackers, HRIS Time-Off Modules & SaaS Platforms" width="100%" />
+</p>
+
 # Awesome Absence & Leave Management [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **The definitive curated directory of open-source absence & leave management systems, self-hosted PTO trackers, HRIS time-off modules, Slack/Microsoft Teams absence bots, and commercial SaaS leave tracking platforms.**
