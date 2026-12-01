@@ -40,75 +40,57 @@ A curated list of the best open-source absence & leave management systems, PTO t
 
 ## Open-Source Software
 
-
-
 ### Dedicated Leave & PTO Management Systems
 
-
-
-* [TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application) - Simple yet powerful open-source absence and PTO management web application for small and medium businesses featuring calendar views, pro-rated allowances, and iCal feeds.
-
-* [TimeOff-Alien](https://github.com/ashlessscythe/timeoff-alien) - Actively maintained community fork of TimeOff.Management featuring PostgreSQL support, Docker Compose deployment, three-step approval workflows, and encrypted backups.
-
-* [Jorani](https://jorani.org) - Free and open-source leave management system designed for small and medium organizations to manage leave requests, overtime, and approval workflows. ([Source Code](https://github.com))
-
-* [Urlaubsverwaltung](https://urlaubsverwaltung.org) - Open-source, self-hosted leave and absence management web application built with Java/Spring Boot supporting vacation requests, sick notes, and overtime tracking. ([Source Code](https://github.com))
-
-* [newtelco-timeoff](https://github.com/ndom91/newtelco-timeoff) - Modern Next.js and Prisma company time-off, absence, and vacation management app with Active Directory sync and Excel reporting.
-
-* [TimeOff (Seegno Fork)](https://github.com/seegno-forks/timeoff) - Self-hosted Node.js absence management application with department rules, pro-rata vacation calculation, and supervisor email approvals.
-
-* [Leave-Management (.NET)](https://github.com/ismaelmiah/Leave-Management) - Open-source ASP.NET Core employee leave allocation, request, and approval web application.
-
-
+* [TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application) [![GitHub stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers) - Simple yet powerful open-source absence and PTO management web application for small and medium businesses featuring calendar views, pro-rated allowances, and iCal feeds.
+* [Jorani](https://jorani.org) [![GitHub stars](https://img.shields.io/github/stars/jorani/jorani?style=social&color=white)](https://github.com/jorani/jorani/stargazers) ([Source Code](https://github.com/jorani/jorani)) - Free and open-source leave management system designed for small and medium organizations to manage leave requests, overtime, and approval workflows.
+* [Urlaubsverwaltung](https://urlaubsverwaltung.org) [![GitHub stars](https://img.shields.io/github/stars/urlaubsverwaltung/urlaubsverwaltung?style=social&color=white)](https://github.com/urlaubsverwaltung/urlaubsverwaltung/stargazers) ([Source Code](https://github.com/urlaubsverwaltung/urlaubsverwaltung)) - Open-source, self-hosted leave and absence management web application built with Java/Spring Boot supporting vacation requests, sick notes, and overtime tracking.
+* [HR.LeaveManagement (Clean Architecture)](https://github.com/trevoirwilliams/HR.LeaveManagement.CleanArchitecture-dotnet5) [![GitHub stars](https://img.shields.io/github/stars/trevoirwilliams/HR.LeaveManagement.CleanArchitecture-dotnet5?style=social&color=white)](https://github.com/trevoirwilliams/HR.LeaveManagement.CleanArchitecture-dotnet5/stargazers) - ASP.NET Core employee leave management system built with MediatR, CQRS, and Clean Architecture patterns for leave allocations and approvals.
+* [Leave Management System](https://github.com/NaveenKumarK219/leave-management-system) [![GitHub stars](https://img.shields.io/github/stars/NaveenKumarK219/leave-management-system?style=social&color=white)](https://github.com/NaveenKumarK219/leave-management-system/stargazers) - Web application for managing employee leave requests, approvals, and absence queries.
+* [Leave Form Management](https://github.com/Abinaya-Siva/Leave_Form_Management) [![GitHub stars](https://img.shields.io/github/stars/Abinaya-Siva/Leave_Form_Management?style=social&color=white)](https://github.com/Abinaya-Siva/Leave_Form_Management/stargazers) - Digital leave tracking workflow replacing manual paperwork with employee leave submission and admin approval tracking.
+* [Lue](https://github.com/comquas/Lue) [![GitHub stars](https://img.shields.io/github/stars/comquas/Lue?style=social&color=white)](https://github.com/comquas/Lue/stargazers) - Lightweight internal time-off and employee leave tracking system.
+* [newtelco-timeoff](https://github.com/ndom91/newtelco-timeoff) [![GitHub stars](https://img.shields.io/github/stars/ndom91/newtelco-timeoff?style=social&color=white)](https://github.com/ndom91/newtelco-timeoff/stargazers) - Modern Next.js and Prisma company time-off, absence, and vacation management app with Active Directory sync and Excel reporting.
+* [TimeOff-Alien](https://github.com/ashlessscythe/timeoff-alien) [![GitHub stars](https://img.shields.io/github/stars/ashlessscythe/timeoff-alien?style=social&color=white)](https://github.com/ashlessscythe/timeoff-alien/stargazers) - Actively maintained community fork of TimeOff.Management featuring PostgreSQL support, Docker Compose deployment, three-step approval workflows, and encrypted backups.
+* [Leave-Management (.NET)](https://github.com/ismaelmiah/Leave-Management) [![GitHub stars](https://img.shields.io/github/stars/ismaelmiah/Leave-Management?style=social&color=white)](https://github.com/ismaelmiah/Leave-Management/stargazers) - Open-source ASP.NET Core employee leave allocation, request, and approval web application.
+* [TimeOff (Seegno Fork)](https://github.com/seegno-forks/timeoff) [![GitHub stars](https://img.shields.io/github/stars/seegno-forks/timeoff?style=social&color=white)](https://github.com/seegno-forks/timeoff/stargazers) - Self-hosted Node.js absence management application with department rules, pro-rata vacation calculation, and supervisor email approvals.
 
 ### Full-Featured HRIS & ERP Suites with Leave Management
 
-
-
-* [Frappe HR](https://frappehr.com) - Modern, open-source HR and payroll software featuring comprehensive leave policies, accrual allocation, holiday lists, and multi-level approvals. ([Source Code](https://github.com))
-
-* [Odoo Time Off](https://odoo.com) - Modular open-source ERP and HR suite with dedicated Time Off management, accrual plans, public holiday calendars, and team availability views. ([Source Code](https://github.com))
-
-* [OrangeHRM](https://orangehrm.com) - Comprehensive open-source Human Resource Management system featuring configurable leave rules, carry-forward policies, and employee self-service portals. ([Source Code](https://github.com))
-
-* [Horilla](https://horilla.com) - Free, open-source Django HR software including complete leave management, leave type configuration, and attendance integration. ([Source Code](https://github.com))
-
-* [IceHrm](https://icehrm.com) - Open-source HRIS platform supporting paid time off, sick leave rules, team leave calendars, and supervisor approval chains. ([Source Code](https://github.com))
-
-* [Sentrifugo](http://sentrifugo.com) - Free and open-source human resource management system with leave management, holiday calendars, and manager approval workflows. ([Source Code](https://github.com))
-
-* [MintHCM](https://minthcm.org) - Open-source Human Capital Management system featuring absence tracking, employee records, and time management. ([Source Code](https://github.com))
-
-* [Dolibarr HRM](https://dolibarr.org) - Open-source ERP & CRM suite with an integrated leave and holiday request module for tracking employee absences. ([Source Code](https://github.com))
-
-* [OpenHRApp](https://github.com) - Self-hosted TypeScript PWA HR, attendance, and leave management system with email notifications.
-
-
+* [Odoo Time Off](https://odoo.com) [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) ([Source Code](https://github.com/odoo/odoo)) - Modular open-source ERP and HR suite with dedicated Time Off management, accrual plans, public holiday calendars, and team availability views.
+* [ERPNext](https://erpnext.com) [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) ([Source Code](https://github.com/frappe/erpnext)) - Comprehensive open-source ERP platform with built-in HR, employee directory, holiday calendars, and absence management integration.
+* [Frappe HR](https://frappehr.com) [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) ([Source Code](https://github.com/frappe/hrms)) - Modern, open-source HR and payroll software featuring comprehensive leave policies, accrual allocation, holiday lists, and multi-level approvals.
+* [Ever Gauzy](https://gauzy.co) [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers) ([Source Code](https://github.com/ever-co/ever-gauzy)) - Open-source business management platform (ERP/CRM/HRM) featuring time-off tracking, employee absence calendars, and workforce time management.
+* [Dolibarr HRM](https://dolibarr.org) [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) ([Source Code](https://github.com/Dolibarr/dolibarr)) - Open-source ERP & CRM suite with an integrated leave and holiday request module for tracking employee absences.
+* [Horilla](https://horilla.com) [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers) ([Source Code](https://github.com/horilla/horilla-hr)) - Free, open-source Django HR software including complete leave management, leave type configuration, and attendance integration.
+* [OrangeHRM](https://orangehrm.com) [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) ([Source Code](https://github.com/orangehrm/orangehrm)) - Comprehensive open-source Human Resource Management system featuring configurable leave rules, carry-forward policies, and employee self-service portals.
+* [IceHrm](https://icehrm.com) [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) ([Source Code](https://github.com/gamonoid/icehrm)) - Open-source HRIS platform supporting paid time off, sick leave rules, team leave calendars, and supervisor approval chains.
+* [Sentrifugo](http://sentrifugo.com) [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers) ([Source Code](https://github.com/sapplica/sentrifugo)) - Free and open-source human resource management system with leave management, holiday calendars, and manager approval workflows.
+* [MintHCM](https://minthcm.org) [![GitHub stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers) ([Source Code](https://github.com/minthcm/minthcm)) - Open-source Human Capital Management system featuring absence tracking, employee records, and time management.
+* [SemartHris](https://github.com/KejawenLab/SemartHris) [![GitHub stars](https://img.shields.io/github/stars/KejawenLab/SemartHris?style=social&color=white)](https://github.com/KejawenLab/SemartHris/stargazers) - Enterprise-grade open-source HRIS featuring attendance, leave workflows, and statutory payroll compliance.
+* [SmartHR](https://github.com/MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System) [![GitHub stars](https://img.shields.io/github/stars/MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System?style=social&color=white)](https://github.com/MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System/stargazers) - PHP and MySQL HR and payroll management system with employee leave and holiday tracking.
+* [PasPapan](https://github.com/RiprLutuk/PasPapan) [![GitHub stars](https://img.shields.io/github/stars/RiprLutuk/PasPapan?style=social&color=white)](https://github.com/RiprLutuk/PasPapan/stargazers) - Self-hosted HR operations and attendance platform built with Rust, SvelteKit, and PostgreSQL.
+* [Staff Management System](https://github.com/iamwebwiz/staff-management-system) [![GitHub stars](https://img.shields.io/github/stars/iamwebwiz/staff-management-system?style=social&color=white)](https://github.com/iamwebwiz/staff-management-system/stargazers) - Laravel-based staff administration platform with leave management, payslip generation, and internal messaging.
+* [DutyDuke](https://github.com/Bitnoise/dutyduke) [![GitHub stars](https://img.shields.io/github/stars/Bitnoise/dutyduke?style=social&color=white)](https://github.com/Bitnoise/dutyduke/stargazers) - Self-hosted HR management platform following Clean Architecture principles with onboarding and leave management.
+* [OpenHRApp](https://github.com/mimnets/OpenHRApp) [![GitHub stars](https://img.shields.io/github/stars/mimnets/OpenHRApp?style=social&color=white)](https://github.com/mimnets/OpenHRApp/stargazers) - Self-hosted TypeScript PWA HR, attendance, and leave management system with email notifications.
 
 ### Attendance, Time-Tracking & Shift Scheduling with Time-Off
 
-
-
-* [Kimai](https://kimai.org) - Web-based multi-user time-tracking application supporting vacation tracking, sick leave logging, and working time budgets. ([Source Code](https://github.com))
-
-* [Attendify](https://github.com) - Open-source PHP attendance and leave management platform for tracking employee absences and schedules.
-
-* [TimeTagger](https://timetagger.app) - Open-source, self-hosted time tracker that can be used to log and report PTO, sick days, and billable vs. non-billable hours. ([Source Code](https://github.com))
-
-* [Marathon](https://github.com) - Privacy-focused, self-hosted open-source employee management, timesheet, and absence tracking tool.
-
-* [anuko Time Tracker](https://anuko.com) - Open-source web-based time tracking and project management system with holiday and absence logging features. ([Source Code](https://github.com))
-
-
+* [Kimai](https://kimai.org) [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) ([Source Code](https://github.com/kimai/kimai)) - Web-based multi-user time-tracking application supporting vacation tracking, sick leave logging, and working time budgets.
+* [Attendify](https://github.com/AhmadHassan-BTed/Attendify) [![GitHub stars](https://img.shields.io/github/stars/AhmadHassan-BTed/Attendify?style=social&color=white)](https://github.com/AhmadHassan-BTed/Attendify/stargazers) - Open-source PHP attendance and leave management platform for tracking employee absences and schedules.
+* [TimeTagger](https://timetagger.app) [![GitHub stars](https://img.shields.io/github/stars/almarklein/timetagger?style=social&color=white)](https://github.com/almarklein/timetagger/stargazers) ([Source Code](https://github.com/almarklein/timetagger)) - Open-source, self-hosted time tracker that can be used to log and report PTO, sick days, and billable vs. non-billable hours.
+* [Anuko Time Tracker](https://anuko.com) [![GitHub stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers) ([Source Code](https://github.com/anuko/timetracker)) - Open-source web-based time tracking and project management system with holiday and absence logging features.
+* [PHP Attendance Management System](https://github.com/alexisbriandev/php-attendance-management-system) [![GitHub stars](https://img.shields.io/github/stars/alexisbriandev/php-attendance-management-system?style=social&color=white)](https://github.com/alexisbriandev/php-attendance-management-system/stargazers) - PHP time and attendance platform built to help HR manage employee attendance lifecycles and absences.
+* [Marathon](https://github.com/connervieira/Marathon) [![GitHub stars](https://img.shields.io/github/stars/connervieira/Marathon?style=social&color=white)](https://github.com/connervieira/Marathon/stargazers) - Privacy-focused, self-hosted open-source employee management, timesheet, and absence tracking tool.
 
 ### ChatOps & Slack/Teams Absence Bots
 
-
-
-* [timeoff-slack-bot](https://github.com) - Self-hosted open-source Slack bot for managing employee time-off requests backed by PostgreSQL or Google Sheets.
-
-* [bamboohr-team-cal](https://github.com) - Open-source Python utility for generating shared iCalendar feeds of team absences and who's-out schedules.
+* [deno-request-time-off](https://github.com/slack-samples/deno-request-time-off) [![GitHub stars](https://img.shields.io/github/stars/slack-samples/deno-request-time-off?style=social&color=white)](https://github.com/slack-samples/deno-request-time-off/stargazers) - Official Slack Deno platform sample for routing interactive time-off requests to designated managers for approval or denial.
+* [Livly](https://github.com/JankoLancer/livly) [![GitHub stars](https://img.shields.io/github/stars/JankoLancer/livly?style=social&color=white)](https://github.com/JankoLancer/livly/stargazers) - Free open-source Slack leave management app supporting vacation and sick day approvals plus daily who's-out summaries.
+* [slack-vacation-bot](https://github.com/Kunpero/slack-vacation-bot) [![GitHub stars](https://img.shields.io/github/stars/Kunpero/slack-vacation-bot?style=social&color=white)](https://github.com/Kunpero/slack-vacation-bot/stargazers) - Slash-command driven Slack bot for logging vacation dates, setting away emoji statuses, and preventing overlapping absences.
+* [timeoff-slack-bot](https://github.com/ITWASNOTG/timeoff-slack-bot) [![GitHub stars](https://img.shields.io/github/stars/ITWASNOTG/timeoff-slack-bot?style=social&color=white)](https://github.com/ITWASNOTG/timeoff-slack-bot/stargazers) - Self-hosted open-source Slack bot for managing employee time-off requests backed by PostgreSQL or Google Sheets.
+* [bamboohr-team-cal](https://github.com/tombazhal/bamboohr-team-cal) [![GitHub stars](https://img.shields.io/github/stars/tombazhal/bamboohr-team-cal?style=social&color=white)](https://github.com/tombazhal/bamboohr-team-cal/stargazers) - Open-source Python utility for generating shared iCalendar feeds of team absences and who's-out schedules.
+* [vacation-slack-bot](https://github.com/integer-underflow/vacation-slack-bot) [![GitHub stars](https://img.shields.io/github/stars/integer-underflow/vacation-slack-bot?style=social&color=white)](https://github.com/integer-underflow/vacation-slack-bot/stargazers) - Node.js Slack bot for requesting sick, personal, and vacation leave with automatic Google Calendar synchronization.
+* [leavebot](https://github.com/nilenso/leavebot) [![GitHub stars](https://img.shields.io/github/stars/nilenso/leavebot?style=social&color=white)](https://github.com/nilenso/leavebot/stargazers) - FastAPI-based natural-language Slack leave bot with Google Calendar sync, Harvest integration, and a web admin dashboard.
 
 
 
