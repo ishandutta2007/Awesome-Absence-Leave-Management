@@ -10,6 +10,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Absence-Leave-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Absence-Leave-Management?style=flat-square&logo=github" alt="GitHub forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Absence-Leave-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Absence-Leave-Management?style=flat-square" alt="License" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ✨ **The definitive curated directory of open-source absence & leave management systems, self-hosted PTO trackers, HRIS time-off modules, Slack/Microsoft Teams absence bots, and commercial SaaS leave tracking platforms.**
