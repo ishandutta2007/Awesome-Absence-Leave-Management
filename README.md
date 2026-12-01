@@ -30,6 +30,8 @@
   - 📈 [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - 🧭 [How to Choose a Leave & Absence Management System](#how-to-choose-a-leave--absence-management-system)
 - 🤝 [Contributing](#contributing)
+- ⭐ [Star History](#star-history)
+- 💖 [Support](#support)
 - 📄 [License](#license)
 
 ---
@@ -136,6 +138,20 @@ The global leave and absence management software market is estimated at **$1.2B�
 ## Contributing
 
 🙏 Contributions are welcome! Please feel free to submit a Pull Request to add more open-source absence management systems, PTO trackers, HRIS leave modules, or hosted SaaS platforms. When adding an open-source repository, please include its GitHub star badge linking to `/stargazers` and keep each category sorted by star count.
+
+## Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Absence-Leave-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Absence-Leave-Management&type=date&legend=top-left)
+
+## Support
+
+💖 Thank you for exploring **Awesome Absence & Leave Management**! Keeping this curated directory of open-source leave trackers, HRIS suites, and SaaS pricing benchmarks accurate takes ongoing research.
+
+If this repository helped your team:
+* ⭐ **Star** the repo to help others discover it
+* 🍴 **Fork** it and open a Pull Request to suggest new tools or updates
+* 📣 **Share** it with your People Ops, HR, and engineering colleagues
+* ☕ **Buy me a coffee** on the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ## License
 
