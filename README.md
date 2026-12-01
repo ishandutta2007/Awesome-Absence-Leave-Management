@@ -2,26 +2,26 @@
   <img src="assets/banner.svg" alt="Awesome Absence & Leave Management — Open-Source PTO Trackers, HRIS Time-Off Modules & SaaS Platforms" width="100%" />
 </p>
 
-# Awesome Absence & Leave Management [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# 🗓️ Awesome Absence & Leave Management [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**The definitive curated directory of open-source absence & leave management systems, self-hosted PTO trackers, HRIS time-off modules, Slack/Microsoft Teams absence bots, and commercial SaaS leave tracking platforms.**
+✨ **The definitive curated directory of open-source absence & leave management systems, self-hosted PTO trackers, HRIS time-off modules, Slack/Microsoft Teams absence bots, and commercial SaaS leave tracking platforms.**
 
-> Whether you are looking for a **free self-hosted vacation tracker** (Node.js, Python/Django, PHP, Java/Spring Boot, .NET, Rust), an **enterprise open-source HRIS/ERP suite**, or a **cloud PTO & FMLA compliance platform** with transparent per-employee pricing and free tier limits, this guide helps engineering, People Ops, and HR teams evaluate the best tools side by side.
+> 💡 Whether you are looking for a **free self-hosted vacation tracker** (Node.js, Python/Django, PHP, Java/Spring Boot, .NET, Rust), an **enterprise open-source HRIS/ERP suite**, or a **cloud PTO & FMLA compliance platform** with transparent per-employee pricing and free tier limits, this guide helps engineering, People Ops, and HR teams evaluate the best tools side by side.
 
-Star this repository if you find it useful!
+🌟 Star this repository if you find it useful!
 
-## Contents
+## 📑 Contents
 
-- [Open-Source Software](#open-source-software)
-  - [Dedicated Leave & PTO Management Systems](#dedicated-leave--pto-management-systems)
-  - [Full-Featured HRIS & ERP Suites with Leave Management](#full-featured-hris--erp-suites-with-leave-management)
-  - [Attendance, Time-Tracking & Shift Scheduling with Time-Off](#attendance-time-tracking--shift-scheduling-with-time-off)
-  - [ChatOps & Slack/Teams Absence Bots](#chatops--slackteams-absence-bots)
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-  - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [How to Choose a Leave & Absence Management System](#how-to-choose-a-leave--absence-management-system)
-- [Contributing](#contributing)
-- [License](#license)
+- 🔓 [Open-Source Software](#open-source-software)
+  - 🏖️ [Dedicated Leave & PTO Management Systems](#dedicated-leave--pto-management-systems)
+  - 🏢 [Full-Featured HRIS & ERP Suites with Leave Management](#full-featured-hris--erp-suites-with-leave-management)
+  - ⏱️ [Attendance, Time-Tracking & Shift Scheduling with Time-Off](#attendance-time-tracking--shift-scheduling-with-time-off)
+  - 💬 [ChatOps & Slack/Teams Absence Bots](#chatops--slackteams-absence-bots)
+- ☁️ [SaaS / Hosted Platforms](#saas--hosted-platforms)
+  - 📈 [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- 🧭 [How to Choose a Leave & Absence Management System](#how-to-choose-a-leave--absence-management-system)
+- 🤝 [Contributing](#contributing)
+- 📄 [License](#license)
 
 ---
 
@@ -93,7 +93,7 @@ Star this repository if you find it useful!
 
 The global leave and absence management software market is estimated at **$1.2B–$1.8B in 2025** (projected to reach **$1.35B–$1.97B in 2026**, growing at **~8.7%–9.8% CAGR**) as hybrid work, multi-jurisdiction compliance, and cloud HR adoption accelerate. The sector follows a **hybrid market structure**: **moderately concentrated at the enterprise tier**—where bundled HCM giants like ADP and Workday capture large global rollouts—yet **highly fragmented across SMB and ChatOps point solutions** due to low SaaS entry barriers and country/state-specific labor and statutory leave regulations.
 
-| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| 🌐 Platform | 📝 Description | 💵 Pricing (Starting Tier) | 🎁 Free Tier / Trial Limits | 🏢 Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
 | [ADP Absence Management (ADP Workforce Now)](https://adp.com) | Cloud HR and payroll suite offering automated PTO accruals, FMLA/statutory leave compliance, and manager approval workflows. | ~$23–$30 PEPM (est. Workforce Now software-only tier; $30–$50+ PEPM with outsourced payroll; +10%–20% annual setup fee) | 0-day self-serve free trial (no permanent free tier); interactive online demo & sales-assisted live walkthrough (RUN for <50 employees occasionally offers 3-month promo) | ~$22.3B TTM revenue (~$122B–$125B market cap, NASDAQ: ADP) |
 | [Workday Absence](https://workday.com) | Enterprise cloud HCM module supporting complex global absence policies, statutory leave rules, and workforce scheduling. | ~$14–$28 PEPM negotiated ($20–$40 PEPM list for Core HCM + Absence; $34–$100+ PEPM for broader suites) | 0-day self-serve free trial (no permanent free tier); sales-led demo & scoped PoC sandbox (30-day guided trial available only on standalone Adaptive Planning) | ~$9.6B annual revenue (~$45B–$46B market cap, NASDAQ: WDAY) |
@@ -117,17 +117,17 @@ The global leave and absence management software market is estimated at **$1.2B�
 
 ## How to Choose a Leave & Absence Management System
 
-* **Self-Hosted Open Source vs. Cloud SaaS:** Choose self-hosted open-source leave trackers (such as **TimeOff.Management**, **Jorani**, **Urlaubsverwaltung**, **Frappe HR**, or **Horilla**) when data residency, zero per-seat licensing fees, or custom approval workflows matter most. Choose SaaS platforms when you need turnkey payroll sync, statutory compliance updates, or managed mobile apps.
-* **Accrual Policies & Regional Compliance:** Verify support for pro-rated PTO accruals, carry-over caps, time-off-in-lieu (TOIL), public holiday calendars by country/state, and statutory leave rules (such as FMLA, parental leave, and sick-note tracking).
-* **ChatOps & Calendar Integrations:** Remote and hybrid teams benefit from native **Slack**, **Microsoft Teams**, **Google Workspace**, **Outlook**, and **iCal** feed syncing so employees can submit time-off requests and view who's-out calendars without context switching.
-* **Total Cost of Ownership (TCO):** Compare per-employee-per-month (PEPM) tiers, minimum monthly seat thresholds, setup fees, and free-forever caps (up to 5–10 users on tools like Zoho People, AttendanceBot, LeaveBoard, and Day Off) against self-hosting infrastructure overhead.
+* 🛠️ **Self-Hosted Open Source vs. Cloud SaaS:** Choose self-hosted open-source leave trackers (such as **TimeOff.Management**, **Jorani**, **Urlaubsverwaltung**, **Frappe HR**, or **Horilla**) when data residency, zero per-seat licensing fees, or custom approval workflows matter most. Choose SaaS platforms when you need turnkey payroll sync, statutory compliance updates, or managed mobile apps.
+* 📜 **Accrual Policies & Regional Compliance:** Verify support for pro-rated PTO accruals, carry-over caps, time-off-in-lieu (TOIL), public holiday calendars by country/state, and statutory leave rules (such as FMLA, parental leave, and sick-note tracking).
+* 💬 **ChatOps & Calendar Integrations:** Remote and hybrid teams benefit from native **Slack**, **Microsoft Teams**, **Google Workspace**, **Outlook**, and **iCal** feed syncing so employees can submit time-off requests and view who's-out calendars without context switching.
+* 💰 **Total Cost of Ownership (TCO):** Compare per-employee-per-month (PEPM) tiers, minimum monthly seat thresholds, setup fees, and free-forever caps (up to 5–10 users on tools like Zoho People, AttendanceBot, LeaveBoard, and Day Off) against self-hosting infrastructure overhead.
 
 ---
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request to add more open-source absence management systems, PTO trackers, HRIS leave modules, or hosted SaaS platforms. When adding an open-source repository, please include its GitHub star badge linking to `/stargazers` and keep each category sorted by star count.
+🙏 Contributions are welcome! Please feel free to submit a Pull Request to add more open-source absence management systems, PTO trackers, HRIS leave modules, or hosted SaaS platforms. When adding an open-source repository, please include its GitHub star badge linking to `/stargazers` and keep each category sorted by star count.
 
 ## License
 
-This repository is licensed under the [MIT License](LICENSE).
+📄 This repository is licensed under the [MIT License](LICENSE).
