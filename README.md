@@ -118,37 +118,27 @@ A curated list of the best open-source absence & leave management systems, PTO t
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global leave and absence management software market is estimated at **$1.2B–$1.8B in 2025** (projected to reach **$1.35B–$1.97B in 2026**, growing at **~8.7%–9.8% CAGR**) as hybrid work, multi-jurisdiction compliance, and cloud HR adoption accelerate. The sector follows a **hybrid market structure**: **moderately concentrated at the enterprise tier**—where bundled HCM giants like ADP and Workday capture large global rollouts—yet **highly fragmented across SMB and ChatOps point solutions** due to low SaaS entry barriers and country/state-specific labor and statutory leave regulations.
 
-* [Paycom Absence Management](https://paycom.com) - Enterprise HR and payroll platform featuring self-service time-off requests, automated accrual tracking, and staffing conflict alerts.
-
-* [ADP Absence Management (ADP Workforce Now)](https://adp.com) - Cloud HR and payroll suite offering automated PTO accruals, FMLA/statutory leave compliance, and manager approval workflows.
-
-* [Workday Absence](https://workday.com) - Enterprise cloud HCM module supporting complex global absence policies, statutory leave rules, and workforce scheduling.
-
-* [Calamari](https://calamari.io) - Cloud leave management and attendance tracking tool featuring custom absence rules, multi-level approvals, and Slack/Teams/Google Workspace integrations.
-
-* [LeaveBoard](https://leaveboard.com) - Cloud HR and leave management software offering self-service PTO tracking, allowance calculators, and team absence calendars.
-
-* [Timetastic](https://timetastic.co.uk) - Simple, cloud-based staff leave planner and PTO tracker with central wallcharts, Slack/Teams notifications, and calendar feeds.
-
-* [PurelyHR](https://purelyhr.com) - Modular cloud HR software specializing in customizable time-off tracking, accrual rules, and employee self-service portals.
-
-* [AttendanceBot](https://attendancebot.com) - Chat-first time tracking and leave management bot natively integrated into Slack and Microsoft Teams.
-
-* [Rippling Leave Management](https://rippling.com) - Unified workforce platform automating PTO policies, accrual calculations, payroll syncing, and local leave compliance.
-
-* [BambooHR Time Off](https://bamboohr.com) - Cloud HRIS platform with intuitive PTO request workflows, customizable accrual schedules, and shared company out-of-office calendars.
-
-* [Vacation Tracker](https://vacationtracker.io) - Leave tracking platform built for Slack, Microsoft Teams, and Google Workspace with multi-location holiday calendars and custom leave types.
-
-* [Leave Dates](https://leavedates.com) - Staff leave planner and PTO tracking web and mobile app featuring visual wallcharts and allowance management.
-
-* [PlanMyLeave](https://planmyleave.com) - Cloud leave and attendance management system supporting time-off-in-lieu (TOIL), multi-level approvals, and custom policies.
-
-* [Day Off](https://day-off.app) - Lightweight PTO and vacation tracker for small and growing teams with mobile apps and Slack integration.
-
-* [Zoho People](https://zoho.com) - Cloud HR management platform including customizable leave types, accrual rules, and attendance tracking.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [ADP Absence Management (ADP Workforce Now)](https://adp.com) | Cloud HR and payroll suite offering automated PTO accruals, FMLA/statutory leave compliance, and manager approval workflows. | ~$23–$30 PEPM (est. Workforce Now software-only tier; $30–$50+ PEPM with outsourced payroll; +10%–20% annual setup fee) | 0-day self-serve free trial (no permanent free tier); interactive online demo & sales-assisted live walkthrough (RUN for <50 employees occasionally offers 3-month promo) | ~$22.3B TTM revenue (~$122B–$125B market cap, NASDAQ: ADP) |
+| [Workday Absence](https://workday.com) | Enterprise cloud HCM module supporting complex global absence policies, statutory leave rules, and workforce scheduling. | ~$14–$28 PEPM negotiated ($20–$40 PEPM list for Core HCM + Absence; $34–$100+ PEPM for broader suites) | 0-day self-serve free trial (no permanent free tier); sales-led demo & scoped PoC sandbox (30-day guided trial available only on standalone Adaptive Planning) | ~$9.6B annual revenue (~$45B–$46B market cap, NASDAQ: WDAY) |
+| [Paycom Absence Management](https://paycom.com) | Enterprise HR and payroll platform featuring self-service time-off requests, automated accrual tracking, and staffing conflict alerts. | ~$25–$36 PEPM (est. full HCM platform; ~$12–$18 PEPM standalone payroll; +10%–30% annual contract setup fee) | 0-day self-serve free trial (no permanent free tier); sales-guided personalized demo and live walkthroughs only | ~$2.14B TTM revenue (~$10.7B–$11.1B market cap, NYSE: PAYC) |
+| [Zoho People](https://zoho.com) | Cloud HR management platform including customizable leave types, accrual rules, and attendance tracking. | $1.25/user/month (Essential HR, billed annually; 5-user paid minimum) | Free Forever up to 5 users (core employee database & basic time-off tracking; excludes attendance, shifts, timesheets, and performance); plus 30-day paid-tier trial | ~$1.45B annual revenue (Zoho Corp, ₹12,313 Cr FY filing; private) |
+| [Rippling Leave Management](https://rippling.com) | Unified workforce platform automating PTO policies, accrual calculations, payroll syncing, and local leave compliance. | $8/employee/month Core Platform + monthly base fee (~$15–$35+ PEPM total with Time Off, Attendance & Payroll add-ons) | 0-day self-serve free trial (no permanent free tier); sales-guided live demo with promotional startup software credits for eligible VC-backed startups | ~$1.0B+ ARR ($16.8B valuation, Series G) |
+| [BambooHR Time Off](https://bamboohr.com) | Cloud HRIS platform with intuitive PTO request workflows, customizable accrual schedules, and shared company out-of-office calendars. | $10/employee/month (Core tier for >25 employees; ~$250/month flat for ≤25 employees; Pro $17 PEPM) | 7-day free trial (no credit card required upfront, auto-expires; no permanent free tier) | ~$274M–$350M+ est. ARR (private, PE-backed) |
+| [Timetastic](https://timetastic.co.uk) | Simple, cloud-based staff leave planner and PTO tracker with central wallcharts, Slack/Teams notifications, and calendar feeds. | $1.50/user/month (£1.20–£1.50/user/mo Business plan; Pro $2.50/£2.00/user/mo; 50% discount for charities/B Corps) | 30-day free trial (no credit card required, full feature access, no user cap during trial; no permanent free tier) | ~$5.1M (£3.9M) annual revenue (UK filing; acquired by Citation/KKR) |
+| [AttendanceBot](https://attendancebot.com) | Chat-first time tracking and leave management bot natively integrated into Slack and Microsoft Teams. | $4/user/month (Standard plan billed annually; $6/user/mo billed monthly; Pro $6/user/mo annual) | Free Forever up to 5 users (basic leave & hybrid tracking); plus 14-day free trial of Pro plan (no credit card required) | ~$4.5M est. ARR (Anaek; private) |
+| [Calamari](https://calamari.io) | Cloud leave management and attendance tracking tool featuring custom absence rules, multi-level approvals, and Slack/Teams/Google Workspace integrations. | $2.00/user/month (Leave Management module billed annually; 10-user / $20/mo minimum billing) | 14-day free trial (no credit card required, full access to all modules and unlimited users during trial; no permanent free tier) | ~$2.7M–$3.9M est. annual revenue (~35 employees; private) |
+| [Vacation Tracker](https://vacationtracker.io) | Leave tracking platform built for Slack, Microsoft Teams, and Google Workspace with multi-location holiday calendars and custom leave types. | $2.00/user/month (Core plan billed annually; $25/mo minimum; Complete plan $3.67–$4.00/user/mo) | 14-day free trial (no credit card required, full feature and integration access during trial; no permanent free tier) | ~$2.0M–$3.0M est. ARR (bootstrapped; private) |
+| [PurelyHR](https://purelyhr.com) | Modular cloud HR software specializing in customizable time-off tracking, accrual rules, and employee self-service portals. | $5.00/user/month mandatory Staff base + $25–$28.75/user/month Time-Off module (10% annual discount; admins unbilled) | 21-day free trial (no credit card required, includes free setup & support; no permanent free tier) | ~$990K–$1M+ est. annual revenue (Ironflow Technologies; acquired by Sherweb) |
+| [Leave Dates](https://leavedates.com) | Staff leave planner and PTO tracking web and mobile app featuring visual wallcharts and allowance management. | £0.75/user/month (~$1.00–$1.40/user/mo Starter billed annually; Essential £1.50/user/mo annual; excl. VAT) | 30-day free trial (no credit card required, full feature access with unlimited employees; no permanent free tier) | ~$880K est. ARR (private, UK) |
+| [Day Off](https://day-off.app) | Lightweight PTO and vacation tracker for small and growing teams with mobile apps and Slack integration. | $2.00/user/month (Pro plan with $20/mo minimum; Pro + Time Tracker $3/user/mo with $30/mo min) | Free Forever up to 10 users (1 team/location, single approver, basic leave types; excludes Slack/Teams/Calendar integrations & accruals) | <$1M (€0–€1M est. annual revenue; DAY OFF LTD, bootstrapped) |
+| [LeaveBoard](https://leaveboard.com) | Cloud HR and leave management software offering self-service PTO tracking, allowance calculators, and team absence calendars. | $1.35/employee/month (Pro plan, billed upon adding 10th employee) | Free Forever up to 9 employees (includes time-off tracking, directory, calendars & reports; 10th employee triggers 14-day Pro trial) | <$1M est. ARR (bootstrapped, <20 employees, 2,000+ managers) |
+| [PlanMyLeave](https://planmyleave.com) | Cloud leave and attendance management system supporting time-off-in-lieu (TOIL), multi-level approvals, and custom policies. | $1.00/user/month (core plans starting at $20–$30/mo minimum package; inactive users unbilled) | 60-day free trial (no credit card required, unlimited users, free setup & support; no permanent free tier) | ~$285K est. annual revenue (Expert Outsource; bootstrapped) |
 
 
 
