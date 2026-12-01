@@ -4,6 +4,14 @@
 
 # 🗓️ Awesome Absence & Leave Management [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Absence-Leave-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Absence-Leave-Management?style=flat-square&logo=github&color=gold" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Absence-Leave-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Absence-Leave-Management?style=flat-square&logo=github" alt="GitHub forks" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Absence-Leave-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Absence-Leave-Management?style=flat-square" alt="License" /></a>
+</p>
+
 ✨ **The definitive curated directory of open-source absence & leave management systems, self-hosted PTO trackers, HRIS time-off modules, Slack/Microsoft Teams absence bots, and commercial SaaS leave tracking platforms.**
 
 > 💡 Whether you are looking for a **free self-hosted vacation tracker** (Node.js, Python/Django, PHP, Java/Spring Boot, .NET, Rust), an **enterprise open-source HRIS/ERP suite**, or a **cloud PTO & FMLA compliance platform** with transparent per-employee pricing and free tier limits, this guide helps engineering, People Ops, and HR teams evaluate the best tools side by side.
