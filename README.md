@@ -137,7 +137,7 @@ The global leave and absence management software market is estimated at **$1.2B�
 
 ## Contributing
 
-🙏 Contributions are welcome! Please feel free to submit a Pull Request to add more open-source absence management systems, PTO trackers, HRIS leave modules, or hosted SaaS platforms. When adding an open-source repository, please include its GitHub Stars_Badge linking to `/stargazers` and keep each category sorted by Stars_Count.
+🙏 Contributions are welcome! Please feel free to submit a Pull Request to add more open-source absence management systems, PTO trackers, HRIS leave modules, or hosted SaaS platforms. When adding an open-source repository, please include its GitHub_Stars_Badge linking to `/stargazers` and keep each category sorted by Stars_Count.
 
 ## Star History
 
